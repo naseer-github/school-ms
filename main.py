@@ -61,6 +61,7 @@ def main():
             #invalid choice
             print("⚠️ Invalid choice! Please try again.")
 print("hello from main.py")
+print("hello from practice_branch")
 
 if __name__ == "__main__":
     main()
