@@ -60,7 +60,7 @@ def main():
         else:
             #invalid choice
             print("⚠️ Invalid choice! Please try again.")
-
+print("hello from main.py")
 
 if __name__ == "__main__":
     main()
